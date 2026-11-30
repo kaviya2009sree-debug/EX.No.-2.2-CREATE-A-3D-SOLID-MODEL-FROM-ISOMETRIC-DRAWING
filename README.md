@@ -10,7 +10,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## PROcCEDURE:
+## PROCEDURE:
 
 1.Open the Fusion 360 software.
 
@@ -73,11 +73,13 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 25.Save the completed design.
 
 ## INPUT:
+
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
-Output:
+## Output:
 
 <img width="796" height="645" alt="Screenshot 2026-11-16 220401" src="https://github.com/user-attachments/assets/821de466-5846-4fbb-aa78-2e206de990a0" />
+
 
 <img width="1017" height="717" alt="Screenshot 2026-11-15 205626" src="https://github.com/user-attachments/assets/28635d09-bfd1-4ff6-aaf2-89d45fa48e1d" />
 
